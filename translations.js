@@ -3,6 +3,7 @@
 // RDD 52 report templates. Columns: canonical English, German, French, Italian.
 // {0}, {1}, ... are evidence values, not translatable text. Keep XML/marker names intact.
 const RDD52_REPORT_TEXT = [
+  ['Encryption metadata is unavailable for {0}.', 'Für {0} sind keine Verschlüsselungsmetadaten verfügbar.', 'Les métadonnées de chiffrement sont indisponibles pour {0}.', 'I metadati di cifratura non sono disponibili per {0}.'],
   ['Integrity packs {0}/{1} structurally valid', 'Struktur von {0}/{1} Integritätspaketen gültig', 'Structure valide pour {0}/{1} paquets d’intégrité', 'Struttura valida per {0}/{1} pacchetti di integrità'],
   ['{0} missing', '{0} fehlen', '{0} manquants', '{0} mancanti'],
   ['{0} malformed', '{0} fehlerhaft', '{0} mal formés', '{0} malformati'],
